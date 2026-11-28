@@ -1,5 +1,19 @@
 [
   {
+    "id": "13M-2H_aNnI",
+    "title": "Seu agente abriu o PR. E agora?",
+    "published": "2026-11-28",
+    "url": "https://www.youtube.com/watch?v=13M-2H_aNnI",
+    "thumb": "https://i.ytimg.com/vi/13M-2H_aNnI/hqdefault.jpg"
+  },
+  {
+    "id": "vYSwFA8tC34",
+    "title": "Digest IA e dev 28/11: Agente de IA do Google publica seis artigos matemáticos em um dia #Shorts",
+    "published": "2026-11-28",
+    "url": "https://www.youtube.com/watch?v=vYSwFA8tC34",
+    "thumb": "https://i.ytimg.com/vi/vYSwFA8tC34/hqdefault.jpg"
+  },
+  {
     "id": "LhjOMtYQjSs",
     "title": "Digest IA e dev 27/11: Anthropic reescreve a API Messages em Rust #Shorts",
     "published": "2026-11-27",
@@ -40,19 +54,5 @@
     "published": "2026-11-23",
     "url": "https://www.youtube.com/watch?v=6bKUlmC14EY",
     "thumb": "https://i.ytimg.com/vi/6bKUlmC14EY/hqdefault.jpg"
-  },
-  {
-    "id": "sZeNYPR1uIo",
-    "title": "GPT-6.1 Terra: IA que usa o computador",
-    "published": "2026-11-15",
-    "url": "https://www.youtube.com/watch?v=sZeNYPR1uIo",
-    "thumb": "https://i.ytimg.com/vi/sZeNYPR1uIo/hqdefault.jpg"
-  },
-  {
-    "id": "4vpHuXXZYfU",
-    "title": "Digest IA e dev 15/11: Google lança Gemini 4 Hydrogen, modelo mais rápido para trabalho… #Shorts",
-    "published": "2026-11-15",
-    "url": "https://www.youtube.com/watch?v=4vpHuXXZYfU",
-    "thumb": "https://i.ytimg.com/vi/4vpHuXXZYfU/hqdefault.jpg"
   }
 ]
