@@ -1,5 +1,12 @@
 [
   {
+    "title": "7 ferramentas de IA e desenvolvimento que entraram no meu radar",
+    "date": "2026-11-30",
+    "url": "https://felvieira.github.io/blog/posts/2026-11-30-7-ferramentas-de-ia-e-desenvolvimento-que-entraram-no-meu-radar.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-11-30-7-ferramentas-de-ia-e-desenvolvimento-que-entraram-no-meu-radar-cover.png",
+    "excerpt": "Um radar prático de sete ferramentas para avaliar habilidades, mapas, grafos, 3D, interfaces, agentes de código e ambientes isolados."
+  },
+  {
     "title": "O orçamento invisível dos agentes de IA: contexto, tempo e risco",
     "date": "2026-11-27",
     "url": "https://felvieira.github.io/blog/posts/2026-11-27-orcamento-invisivel-agentes-ia-contexto-tempo-risco.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-11-09-memoria-de-agentes-de-ia-lembrar-esquecer.html",
     "cover": null,
     "excerpt": "Dar mais memória ao agente nem sempre ajuda. Veja o que vale gravar, o que deve ser descartado e por que o humano precisa auditar."
-  },
-  {
-    "title": "7 ferramentas de IA que entraram no meu radar",
-    "date": "2026-11-04",
-    "url": "https://felvieira.github.io/blog/posts/2026-11-04-7-ferramentas-de-ia-que-entraram-no-meu-radar.html",
-    "cover": null,
-    "excerpt": "Sete ferramentas que cruzaram meu radar: infraestrutura, depuração, engenharia reversa, interfaces, colaboração e coleta de dados para quem constrói com agentes."
   }
 ]
