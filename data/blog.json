@@ -1,5 +1,12 @@
 [
   {
+    "title": "Agentes de IA precisam de uma fonte única para ferramentas e skills",
+    "date": "2026-12-02",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia-cover.png",
+    "excerpt": "Quando ferramentas e instruções se separam, o agente aprende uma versão velha do sistema. Uma fonte única reduz drift, confusão e autorização escondida."
+  },
+  {
     "title": "7 ferramentas de IA e desenvolvimento que entraram no meu radar",
     "date": "2026-11-30",
     "url": "https://felvieira.github.io/blog/posts/2026-11-30-7-ferramentas-de-ia-e-desenvolvimento-que-entraram-no-meu-radar.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-11-10-launch-studio-videos-produto-codigo-agentes-ia.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-11-10-launch-studio-videos-produto-codigo-agentes-ia-cover.png",
     "excerpt": "Como o Launch Studio transforma código e dados do produto em animação, com agentes, renderização por tempo e revisão humana."
-  },
-  {
-    "title": "Memória de agentes de IA: o que lembrar, o que esquecer e quem decide",
-    "date": "2026-11-09",
-    "url": "https://felvieira.github.io/blog/posts/2026-11-09-memoria-de-agentes-de-ia-lembrar-esquecer.html",
-    "cover": null,
-    "excerpt": "Dar mais memória ao agente nem sempre ajuda. Veja o que vale gravar, o que deve ser descartado e por que o humano precisa auditar."
   }
 ]
