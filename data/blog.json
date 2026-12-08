@@ -1,5 +1,12 @@
 [
   {
+    "title": "O que um emulador local ensina sobre testar agentes de programação",
+    "date": "2026-12-07",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-07-emulador-local-testar-agentes-programacao.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-07-emulador-local-testar-agentes-programacao-cover.png",
+    "excerpt": "Testar agentes contra serviços de nuvem sem depender de uma conta real parece simples, mas revela uma diferença importante entre imitar respostas e reproduzir comportamentos."
+  },
+  {
     "title": "Agentes de IA precisam de uma fonte única para ferramentas e skills",
     "date": "2026-12-02",
     "url": "https://felvieira.github.io/blog/posts/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-11-13-agentes-de-ia-com-freio-de-mao-aprovacoes-antes-da-acao.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-11-13-agentes-de-ia-com-freio-de-mao-aprovacoes-antes-da-acao-cover.png",
     "excerpt": "Um guia prático para desenhar pontos de aprovação em agentes de IA, equilibrando autonomia, segurança e uma boa experiência no frontend."
-  },
-  {
-    "title": "Launch Studio: vídeos de produto feitos com código e agentes de IA",
-    "date": "2026-11-10",
-    "url": "https://felvieira.github.io/blog/posts/2026-11-10-launch-studio-videos-produto-codigo-agentes-ia.html",
-    "cover": "https://felvieira.github.io/blog/assets/images/2026-11-10-launch-studio-videos-produto-codigo-agentes-ia-cover.png",
-    "excerpt": "Como o Launch Studio transforma código e dados do produto em animação, com agentes, renderização por tempo e revisão humana."
   }
 ]
