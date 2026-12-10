@@ -1,5 +1,12 @@
 [
   {
+    "title": "Roteador de modelos, sessões portáteis e mapas sem servidor: 7 ferramentas que anotei esta semana",
+    "date": "2026-12-09",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-09-sete-ferramentas-roteador-sessoes-mapas.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-09-sete-ferramentas-roteador-sessoes-mapas-cover.png",
+    "excerpt": "Sete ferramentas que entraram no meu radar: um roteador de modelos, sessões de agente portáteis, ícones, reset de senha em massa, MCP para casa, busca com SQL e mapas sem servidor. O que cada uma faz, para quem serve e minha leitura."
+  },
+  {
     "title": "O que um emulador local ensina sobre testar agentes de programação",
     "date": "2026-12-07",
     "url": "https://felvieira.github.io/blog/posts/2026-12-07-emulador-local-testar-agentes-programacao.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-11-23-agentes-ia-contratos-ferramentas-claros.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-11-23-agentes-ia-contratos-ferramentas-claros-cover.png",
     "excerpt": "Mais integrações não tornam um agente confiável. Contratos claros definem quando uma ferramenta entra, o que recebe, o que devolve e como falha."
-  },
-  {
-    "title": "Agentes de IA com freio de mão: como desenhar aprovações antes da ação",
-    "date": "2026-11-13",
-    "url": "https://felvieira.github.io/blog/posts/2026-11-13-agentes-de-ia-com-freio-de-mao-aprovacoes-antes-da-acao.html",
-    "cover": "https://felvieira.github.io/blog/assets/images/2026-11-13-agentes-de-ia-com-freio-de-mao-aprovacoes-antes-da-acao-cover.png",
-    "excerpt": "Um guia prático para desenhar pontos de aprovação em agentes de IA, equilibrando autonomia, segurança e uma boa experiência no frontend."
   }
 ]
