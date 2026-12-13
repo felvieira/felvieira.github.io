@@ -1,5 +1,12 @@
 [
   {
+    "id": "Ycbwk2g8Qns",
+    "title": "Dois agentes pegaram a mesma tarefa?",
+    "published": "2026-12-13",
+    "url": "https://www.youtube.com/watch?v=Ycbwk2g8Qns",
+    "thumb": "https://i.ytimg.com/vi/Ycbwk2g8Qns/hqdefault.jpg"
+  },
+  {
     "id": "YTq64VbiQqQ",
     "title": "Digest IA e dev 12/12: Chrome DevTools amplia verificação por agentes no navegador #Shorts",
     "published": "2026-12-12",
@@ -47,12 +54,5 @@
     "published": "2026-12-04",
     "url": "https://www.youtube.com/watch?v=-tQ2TtI8kbo",
     "thumb": "https://i.ytimg.com/vi/-tQ2TtI8kbo/hqdefault.jpg"
-  },
-  {
-    "id": "uivY6NWahcg",
-    "title": "Digest IA e dev 03/12: Amazon lança modelo aberto para tarefas longas #Shorts",
-    "published": "2026-12-03",
-    "url": "https://www.youtube.com/watch?v=uivY6NWahcg",
-    "thumb": "https://i.ytimg.com/vi/uivY6NWahcg/hqdefault.jpg"
   }
 ]
