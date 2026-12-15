@@ -1,5 +1,12 @@
 [
   {
+    "title": "Quando agentes ganham sandbox, rotas e freios: 7 sinais no radar de ferramentas",
+    "date": "2026-12-14",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-14-quando-agentes-ganham-sandbox-rotas-e-freios.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-14-quando-agentes-ganham-sandbox-rotas-e-freios-cover.png",
+    "excerpt": "Sete ferramentas no meu radar apontam para uma mudança prática: agentes precisam de rotas entre modelos, ambientes isolados e revisão humana antes de agir."
+  },
+  {
     "title": "Roteador de modelos, sessões portáteis e mapas sem servidor: 7 ferramentas que anotei esta semana",
     "date": "2026-12-09",
     "url": "https://felvieira.github.io/blog/posts/2026-12-09-sete-ferramentas-roteador-sessoes-mapas.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-11-27-orcamento-invisivel-agentes-ia-contexto-tempo-risco.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-11-24-orcamento-invisivel-agentes-ia-contexto-tempo-risco-cover.png",
     "excerpt": "Agentes de IA não gastam apenas tokens: cada decisão consome contexto, tempo e margem para errar. Veja como tornar esse orçamento visível."
-  },
-  {
-    "title": "Agentes de IA não precisam de mais ferramentas",
-    "date": "2026-11-23",
-    "url": "https://felvieira.github.io/blog/posts/2026-11-23-agentes-ia-contratos-ferramentas-claros.html",
-    "cover": "https://felvieira.github.io/blog/assets/images/2026-11-23-agentes-ia-contratos-ferramentas-claros-cover.png",
-    "excerpt": "Mais integrações não tornam um agente confiável. Contratos claros definem quando uma ferramenta entra, o que recebe, o que devolve e como falha."
   }
 ]
