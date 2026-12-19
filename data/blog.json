@@ -1,5 +1,12 @@
 [
   {
+    "title": "Quando o agente de IA vira operador: 7 pistas de identidade, revisão e rastreabilidade",
+    "date": "2026-12-18",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-18-agente-ia-operador-identidade-revisao-rastreabilidade.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-18-agente-ia-operador-identidade-revisao-rastreabilidade-cover.png",
+    "excerpt": "Bits AI, Claude Code, OpenCode, IAM for Agents, Frontier Hazard Tracker, MolmoWeb 2 e AI Gateway apontam para a mesma mudança: agentes precisam de identidade, evidência e revisão antes de tocar sistemas."
+  },
+  {
     "title": "200 features entregues e o cliente ainda não consegue entrar no app",
     "date": "2026-12-16",
     "url": "https://felvieira.github.io/blog/posts/2026-12-16-200-features-cliente-nao-consegue-entrar-no-app.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia-cover.png",
     "excerpt": "Quando ferramentas e instruções se separam, o agente aprende uma versão velha do sistema. Uma fonte única reduz drift, confusão e autorização escondida."
-  },
-  {
-    "title": "7 ferramentas de IA e desenvolvimento que entraram no meu radar",
-    "date": "2026-11-30",
-    "url": "https://felvieira.github.io/blog/posts/2026-11-30-7-ferramentas-de-ia-e-desenvolvimento-que-entraram-no-meu-radar.html",
-    "cover": "https://felvieira.github.io/blog/assets/images/2026-11-30-7-ferramentas-de-ia-e-desenvolvimento-que-entraram-no-meu-radar-cover.png",
-    "excerpt": "Um radar prático de sete ferramentas para avaliar habilidades, mapas, grafos, 3D, interfaces, agentes de código e ambientes isolados."
   }
 ]
