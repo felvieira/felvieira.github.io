@@ -1,5 +1,12 @@
 [
   {
+    "title": "A fila invisível dos agentes: como desenhar espera, tentativas e cancelamento",
+    "date": "2026-12-21",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-21-fila-invisivel-agentes-espera-tentativas-cancelamento.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-21-fila-invisivel-agentes-espera-tentativas-cancelamento-cover.png",
+    "excerpt": "Um agente não falha apenas quando erra: ele também pode travar a experiência quando espera, tenta de novo ou continua depois que a pessoa desistiu. Veja como desenhar esses estados com clareza."
+  },
+  {
     "title": "Quando o agente de IA vira operador: 7 pistas de identidade, revisão e rastreabilidade",
     "date": "2026-12-18",
     "url": "https://felvieira.github.io/blog/posts/2026-12-18-agente-ia-operador-identidade-revisao-rastreabilidade.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-12-07-emulador-local-testar-agentes-programacao.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-12-07-emulador-local-testar-agentes-programacao-cover.png",
     "excerpt": "Testar agentes contra serviços de nuvem sem depender de uma conta real parece simples, mas revela uma diferença importante entre imitar respostas e reproduzir comportamentos."
-  },
-  {
-    "title": "Agentes de IA precisam de uma fonte única para ferramentas e skills",
-    "date": "2026-12-02",
-    "url": "https://felvieira.github.io/blog/posts/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia.html",
-    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-02-fonte-unica-ferramentas-skills-agentes-ia-cover.png",
-    "excerpt": "Quando ferramentas e instruções se separam, o agente aprende uma versão velha do sistema. Uma fonte única reduz drift, confusão e autorização escondida."
   }
 ]
