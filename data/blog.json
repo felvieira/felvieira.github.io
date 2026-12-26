@@ -1,5 +1,12 @@
 [
   {
+    "title": "Estados vazios em produtos com IA: como orientar sem culpar a pessoa",
+    "date": "2026-12-25",
+    "url": "https://felvieira.github.io/blog/posts/2026-12-25-estados-vazios-produtos-ia-orientar-usuario.html",
+    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-25-estados-vazios-produtos-ia-orientar-usuario-cover.png",
+    "excerpt": "Um estado vazio não é espaço sobrando: é uma chance de explicar o que falta, mostrar um próximo passo seguro e evitar que a pessoa se sinta perdida."
+  },
+  {
     "title": "7 ferramentas de IA e desenvolvimento no meu radar",
     "date": "2026-12-23",
     "url": "https://felvieira.github.io/blog/posts/2026-12-23-7-ferramentas-ia-desenvolvimento-radar.html",
@@ -33,12 +40,5 @@
     "url": "https://felvieira.github.io/blog/posts/2026-12-14-quando-agentes-ganham-sandbox-rotas-e-freios.html",
     "cover": "https://felvieira.github.io/blog/assets/images/2026-12-14-quando-agentes-ganham-sandbox-rotas-e-freios-cover.png",
     "excerpt": "Sete ferramentas no meu radar apontam para uma mudança prática: agentes precisam de rotas entre modelos, ambientes isolados e revisão humana antes de agir."
-  },
-  {
-    "title": "Roteador de modelos, sessões portáteis e mapas sem servidor: 7 ferramentas que anotei esta semana",
-    "date": "2026-12-09",
-    "url": "https://felvieira.github.io/blog/posts/2026-12-09-sete-ferramentas-roteador-sessoes-mapas.html",
-    "cover": "https://felvieira.github.io/blog/assets/images/2026-12-09-sete-ferramentas-roteador-sessoes-mapas-cover.png",
-    "excerpt": "Sete ferramentas que entraram no meu radar: um roteador de modelos, sessões de agente portáteis, ícones, reset de senha em massa, MCP para casa, busca com SQL e mapas sem servidor. O que cada uma faz, para quem serve e minha leitura."
   }
 ]
